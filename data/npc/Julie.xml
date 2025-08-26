@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ANSI"?>
+<npc name="Julie" script="catcher.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="2410" head="96" body="118" legs="81" feet="95" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Ey |PLAYERNAME|. Podrias ayudarme con una {mision}?" />
+		<parameter key="message_decline" value="Tal vez en otro momento!" />
+	</parameters>
+</npc>

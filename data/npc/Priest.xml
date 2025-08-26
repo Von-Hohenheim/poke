@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Priest" script="priest.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="57" />
+	<parameters>
+		<parameter key="message_greet" value="Ey |PLAYERNAME|. Puedo darte una {bendicion} para que pierdas mucha menos experiencia cuando mueras." />
+		<parameter key="message_decline" value="Talvez en otro momento." />
+	</parameters>
+</npc>

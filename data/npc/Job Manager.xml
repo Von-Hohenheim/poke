@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Job Manager" script="vocation.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="1974" />
+	<parameters>
+		<parameter key="message_greet" value="Hola |PLAYERNAME|. Has decidido que destino seguir? Puedo ayudarte a convertirte en {hunter}, {catcher}, {healer}, {blocker} o {explorer}!" />
+		<parameter key="message_decline" value="Talvez en otro momento!" />
+		<parameter key="message_farewell" value="Talvez en otro momento!" />
+		<parameter key="message_walkaway" value="Talvez en otro momento!" />
+	</parameters>
+</npc>

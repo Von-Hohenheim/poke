@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+	<quest name="Beta Tester" startstorageid="65033" startstoragevalue="0">
+		<mission name="Quest" storageid="65033" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Participe do BETA Teste e receba uma outfit exclusiva." />
+			<missionstate id="1" description="Voce participou do BETA Teste e recebeu uma outfit exclusiva." />
+		</mission>
+	</quest>
+	
+	<quest name="Catches" startstorageid="91000" startstoragevalue="0">
+		<mission name="Quest 1" storageid="91000" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Capture 2 rattatas y ve con NPC Julie debajo en el Centro Pokemon de Saffron para recoger tu premio!" />
+			<missionstate id="1" description="Capture 2 rattatas y ve con NPC Julie debajo en el Centro Pokemon de Saffron para recoger tu premio!" />
+		</mission>
+		<mission name="Quest 2" storageid="91000" startvalue="1" endvalue="2">
+			<missionstate id="1" description="Capture 2 bellsprouts y ve con NPC Julie debajo en el Centro Pokemon de Saffron para recoger tu premio!" />
+			<missionstate id="2" description="Capture 2 bellsprouts y ve con NPC Julie debajo en el Centro Pokemon de Saffron para recoger tu premio!" />
+		</mission>
+		<mission name="Quest Diaria" storageid="91000" startvalue="2" endvalue="3">
+			<missionstate id="2" description="Catches aleatorios diarios!" />
+			<missionstate id="3" description="Catches aleatorios diarios!" />
+		</mission>
+	</quest>
+
+	<quest name="Indigo League" startstorageid="91007" startstoragevalue="0">
+		<mission name="Quest" storageid="91007" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Despues de vencer a todos los gimnasios de Kanto, llega el momento del verdadero desafio: La Liga Indigo!" />
+			<missionstate id="1" description="Mostraste tu habilidad al superar a los Elite y tu competencia al vencer a Green, convirtiendote en el nuevo campeon de la Liga Indigo!" />
+		</mission>
+	</quest>
+	<quest name="Johto League" startstorageid="65042" startstoragevalue="0">
+		<mission name="Quest" storageid="65042" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Despues de vencer a todos los gimnasios de Johto, es hora del verdadero desafio: la Liga Johto!" />
+			<missionstate id="1" description="Demostraste tu habilidad al pasar por Elite y tu competencia al vencer a Lance, convirtiéndote en el nuevo campeon de la Liga Johto!" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Pewter - Kanto" startstorageid="65009" startstoragevalue="0">
+		<mission name="Quest" storageid="65009" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Brock en la isla de los Gimnasios!" />
+			<missionstate id="1" description="Derrotastes a Brock y recibio una Insignia da Roca" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Cerulean - Kanto" startstorageid="65010" startstoragevalue="0">
+		<mission name="Quest" storageid="65010" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Misty en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Misty y recibio una Insignia da Cascada" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Vermilion - Kanto" startstorageid="65011" startstoragevalue="0">
+		<mission name="Quest" storageid="65011" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a  Lt. Surge en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Lt. Surge y recibio una Insignia do Trueno" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Celadon - Kanto" startstorageid="65012" startstoragevalue="0">
+		<mission name="Quest" storageid="65012" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Erika en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Erika y recibio una Insignia de Arco-Iris" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Fuchsia - Kanto" startstorageid="65013" startstoragevalue="0">
+		<mission name="Quest" storageid="65013" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote Koga en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Koga y recibio una Insignia da Alma" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Saffron - Kanto" startstorageid="65014" startstoragevalue="0">
+		<mission name="Quest" storageid="65014" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Sabrina en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Sabrina y recibio una Insignia de Pantano" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Cinnabar - Kanto" startstorageid="65015" startstoragevalue="0">
+		<mission name="Quest" storageid="65015" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Blaine en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Blaine y recibio una Insignia de Volcan" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Viridian - Kanto" startstorageid="65016" startstoragevalue="0">
+		<mission name="Quest" storageid="65016" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Giovanni en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Giovanni y recibio una Insignia de Tierra" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Violet - Johto" startstorageid="92008" startstoragevalue="0">
+		<mission name="Quest" storageid="92008" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Falkner en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Falkner y recibio una Insignia Cefiro" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Azalea - Johto" startstorageid="92009" startstoragevalue="0">
+		<mission name="Quest" storageid="92009" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Bugsy en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Bugsy y recibio una Insignia de Colmena" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Goldenrod - Johto" startstorageid="92010" startstoragevalue="0">
+		<mission name="Quest" storageid="92010" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Whitney en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Whitney y recibio una Insignia Niebla" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Ecruteak - Johto" startstorageid="92011" startstoragevalue="0">
+		<mission name="Quest" storageid="92011" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Morty en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Morty y recibio una Insignia Niebla" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Cianwood - Johto" startstorageid="92012" startstoragevalue="0">
+		<mission name="Quest" storageid="92012" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Chunk en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Chunk y recibio una Insignia Tormenta" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Olivine - Johto" startstorageid="92013" startstoragevalue="0">
+		<mission name="Quest" storageid="92013" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Jasmine en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Jasmine y recibio una Insignia Mineral" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Mahogany - Johto" startstorageid="92014" startstoragevalue="0">
+		<mission name="Quest" storageid="92014" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Pryce en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Pryce y recibio una Insignia Glaciar" />
+		</mission>
+	</quest>
+
+	<quest name="Gimnasio de Blackthorn - Johto" startstorageid="92015" startstoragevalue="0">
+		<mission name="Quest" storageid="92015" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Derrote a Clair en la isla de los Gimnasios!!" />
+			<missionstate id="1" description="Derrotastes a Clair y recibio una Insignia de Dragon" />
+		</mission>
+	</quest>
+	
+	<quest name="Underwater Chest" startstorageid="65002" startstoragevalue="0">
+		<mission name="Quest" storageid="65002" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra un cofre en un Hunt Aquatica" />
+			<missionstate id="1" description="Encontraste este cofre en la Hunt Acuatica." />
+		</mission>
+	</quest>
+	
+	<quest name="Dragonair Lost Box" startstorageid="65003" startstoragevalue="0">
+		<mission name="Quest" storageid="65003" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra un cofre en la hunt de Dragonair." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt de Dragonair." />
+		</mission>
+	</quest>
+	
+	<quest name="Marowak Lost Box" startstorageid="65005" startstoragevalue="0">
+		<mission name="Quest" storageid="65005" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt de Marowak." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt hunt de Marowak." />
+		</mission>
+	</quest>
+	
+	<quest name="Aerodactyl Lost Box" startstorageid="65001" startstoragevalue="0">
+		<mission name="Quest" storageid="65001" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt de Aerodactyl." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt hunt de Aerodactyl." />
+		</mission>
+	</quest>
+	
+	<quest name="Gengar Lost Box" startstorageid="65004" startstoragevalue="0">
+		<mission name="Quest" storageid="65004" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt de Gengar." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt hunt de Gengar." />
+		</mission>
+	</quest>
+	
+	<quest name="Venomous Lost Box" startstorageid="65006" startstoragevalue="0">
+		<mission name="Quest" storageid="65006" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt de Veneno." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt hunt de Veneno." />
+		</mission>
+	</quest>
+	
+	<quest name="Machamp Lost Box" startstorageid="65007" startstoragevalue="0">
+		<mission name="Quest" storageid="65007" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt de Machamp." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt hunt de Machamp." />
+		</mission>
+	</quest>
+
+	<quest name="Mochila perdida" startstorageid="65008" startstoragevalue="0">
+		<mission name="Quest" storageid="65008" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra la mochila perdida en el desague pluvial de Saffron." />
+			<missionstate id="1" description="Encontraste la mochila perdida en el desague pluvial de Saffron." />
+		</mission>
+	</quest>
+	
+	<quest name="Un Ninetales peculiar" startstorageid="65018" startstoragevalue="0">
+		<mission name="Quest" storageid="65018" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Reunase con Larissa en Port Harbor para obtener mas informacion sobre su mission." />
+			<missionstate id="1" description="Comerciaste con Arissa y recibiste un Alolan Ninetales." />
+		</mission>
+	</quest>
+	
+	<quest name="La basura de unos, el oro de otros." startstorageid="65019" startstoragevalue="0">
+		<mission name="Quest" storageid="65019" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Brian recibio un Pokemon que no le gustaba, consulte con el, en Saffron." />
+			<missionstate id="1" description="Intercambiaste con Brian y recibiste un Alolan Raticate." />
+		</mission>
+	</quest>
+	
+	<quest name="Una captura accidental" startstorageid="65020" startstoragevalue="0">
+		<mission name="Quest" storageid="65020" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Brendon atrapo un pokemon por accidente y quiere otro, consulta con el en la playa." />
+			<missionstate id="1" description="Negociaste con Brendon y recibiste un Alolan Dugtrio." />
+		</mission>
+	</quest>
+	
+	<quest name="Amante de gatos" startstorageid="65021" startstoragevalue="0">
+		<mission name="Quest" storageid="65021" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Catlover Catarina necesita un favor en Saffron." />
+			<missionstate id="1" description="Ayudaste a Catlover Catarina y recibiste un Alolan Persian." />
+		</mission>
+	</quest>
+	
+	<quest name="El fantasia de ser lider" startstorageid="65022" startstoragevalue="0">
+		<mission name="Quest" storageid="65022" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Larissa quiere un duelo en Saffron." />
+			<missionstate id="1" description="Ganaste el duelo contra Larissa y recibiste un Alolan Marowak." />
+		</mission>
+	</quest>
+	
+	<quest name="Un descubrimiento electrizante" startstorageid="65023" startstoragevalue="0">
+		<mission name="Quest" storageid="65023" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Sparky tiene un cuestionario para ti, buscalo en la entrada de las cuevas." />
+			<missionstate id="1" description="Terminaste el cuestionario de Sparky y recibiste un Alolan Golem." />
+		</mission>
+	</quest>
+	
+	<quest name="Cuanta toxicidad" startstorageid="65024" startstoragevalue="0">
+		<mission name="Quest" storageid="65024" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Luis tiene un problema con su Muk." />
+			<missionstate id="1" description="Ayudaste a Luis y recibiste un Alolan Muk." />
+		</mission>
+	</quest>
+	
+	<quest name="El duelo de Pietro" startstorageid="65025" startstoragevalue="0">
+		<mission name="Quest" storageid="65025" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Pietro quiere batirte en duelo, encuentralo en la isla de lucha." />
+			<missionstate id="1" description="Ganaste el duelo contra Pietro y recibiste un pokemon de alola." />
+		</mission>
+	</quest>
+	
+	<quest name="Johto Lost Box" startstorageid="65032" startstoragevalue="0">
+		<mission name="Quest" storageid="65032" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt Sableye." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt de Sableye." />
+		</mission>
+	</quest>
+	
+	<quest name="Hoenn Lost Box" startstorageid="65031" startstoragevalue="0">
+		<mission name="Quest" storageid="65031" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encontre este baul en el dojo." />
+			<missionstate id="1" description="Encontraste este cofre en el dojo." />
+		</mission>
+	</quest>
+	
+	<quest name="Sinnoh Lost Box" startstorageid="65030" startstoragevalue="0">
+		<mission name="Quest" storageid="65030" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Encuentra este cofre en la hunt hielo." />
+			<missionstate id="1" description="Encontraste este cofre en la hunt de hielo." />
+		</mission>
+	</quest>
+	
+	<quest name="Marinero Naufragado" startstorageid="65033" startstoragevalue="0">
+		<mission name="Quest" storageid="65033" startvalue="0" endvalue="1">
+			<missionstate id="0" description="Descubre la ubicación del marinero." />
+			<missionstate id="1" description="Encontraste al marinero y completaste tu mision." />
+		</mission>
+	</quest>
+
+</quests>
+

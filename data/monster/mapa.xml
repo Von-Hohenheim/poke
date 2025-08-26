@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<monsters> 
+
+<monster>
+	<name></name>
+	<looktype></looktype>
+</monster>
+<monster>
+	<name></name>
+	<looktype></looktype>
+</monster>
+
+</monsters>

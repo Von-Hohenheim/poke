@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Mewtwo" script="mewtwo.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="1053" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Demuestrame que eres lo suficientemente fuerte para enfrentarme, acepta un duelo contra mis pokemons?" />
+		<parameter key="message_decline" value="Continue su jornada!" />
+	</parameters>
+</npc>

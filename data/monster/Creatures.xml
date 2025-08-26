@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<monsters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+		<creature name="Abomasnow" type="monster" looktype="3068" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Abra" type="monster" looktype="966" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Absol" type="monster" looktype="1540" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Accelgor" type="monster" looktype="3904" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Aerodactyl" type="monster" looktype="3403" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Aggron" type="monster" looktype="1487" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alakazam" type="monster" looktype="968" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Dugtrio" type="monster" looktype="3643" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Exeggutor" type="monster" looktype="3644" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Golem" type="monster" looktype="3645" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Marowak" type="monster" looktype="3637" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Muk" type="monster" looktype="3638" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Ninetales" type="monster" looktype="3646" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Persian" type="monster" looktype="3639" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Raichu" type="monster" looktype="3640" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Raticate" type="monster" looktype="3641" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Alolan Sandslash" type="monster" looktype="3642" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Altaria" type="monster" looktype="1515" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ambipom" type="monster" looktype="3032" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ampharos" type="monster" looktype="1084" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Annihilape" type="monster" looktype="3937" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Araquanid" type="monster" looktype="3828" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Arbok" type="monster" looktype="927" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Arcanine" type="monster" looktype="962" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Arceus" type="monster" looktype="3101" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ariados" type="monster" looktype="1071" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Armaldo" type="monster" looktype="1529" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Articuno" type="monster" looktype="3551" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Audino" type="monster" looktype="3632" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Avalugg" type="monster" looktype="3898" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Azelf" type="monster" looktype="3090" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Azumarill" type="monster" looktype="1087" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Banette" type="monster" looktype="1535" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Basculegion" type="monster" looktype="3919" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bastiodon" type="monster" looktype="3019" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bayleef" type="monster" looktype="1056" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Beartic" type="monster" looktype="3873" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Beautifly" type="monster" looktype="3573" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Beedrill" type="monster" looktype="3393" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bellossom" type="monster" looktype="1085" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="bellsprout turret" type="monster" looktype="162" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bellsprout" type="monster" looktype="972" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bibarel" type="monster" looktype="3008" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Blastoise" type="monster" looktype="912" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Blaziken" type="monster" looktype="1438" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Blissey" type="monster" looktype="1145" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Braixen" type="monster" looktype="3415" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Braviary" type="monster" looktype="3940" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Breloom" type="monster" looktype="1467" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Brionne" type="monster" looktype="3427" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bronzong" type="monster" looktype="3045" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="bulbasaur turret" type="monster" looktype="167" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Bulbasaur" type="monster" looktype="904" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Butterfree" type="monster" looktype="3375" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cacturne" type="monster" looktype="1513" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Camerupt" type="monster" looktype="1504" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Carnivine" type="monster" looktype="3063" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Carracosta" type="monster" looktype="3825" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="caterpie turret" type="monster" looktype="163" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Caterpie" type="monster" looktype="913" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Celebi" type="monster" looktype="3633" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Centiskorch" type="monster" looktype="3946" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chandelure" type="monster" looktype="3876" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chansey" type="monster" looktype="1016" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Charizard" type="monster" looktype="909" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="charmander turret" type="monster" looktype="166" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Charmander" type="monster" looktype="907" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Charmeleon" type="monster" looktype="908" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chatot" type="monster" looktype="3049" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cherrim" type="monster" looktype="3490" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chesnaught" type="monster" looktype="3419" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chespin" type="monster" looktype="3417" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chikorita" type="monster" looktype="1055" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chimchar" type="monster" looktype="2998" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Chimecho" type="monster" looktype="1539" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cinderace" type="monster" looktype="3945" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Clawitzer" type="monster" looktype="3862" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Claydol" type="monster" looktype="1525" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Clefable" type="monster" looktype="3184" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Clefairy" type="monster" looktype="3185" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Clodsire" type="monster" looktype="3934" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Electivire" type="monster" looktype="3344" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Gengar" type="monster" looktype="1253" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Mamoswine" type="monster" looktype="3351" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Muk" type="monster" looktype="1248" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Ninetales" type="monster" looktype="1207" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Scyther" type="monster" looktype="1279" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Tentacruel" type="monster" looktype="1234" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloned Typhlosion" type="monster" looktype="1630" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cloyster" type="monster" looktype="994" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Combusken" type="monster" looktype="1437" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Corsola" type="monster" looktype="1125" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Corviknight" type="monster" looktype="3826" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Crabominable" type="monster" looktype="3901" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cradily" type="monster" looktype="1527" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Crawdaunt" type="monster" looktype="1523" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cresselia" type="monster" looktype="3604" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Crobat" type="monster" looktype="1072" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Croconaw" type="monster" looktype="1062" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cubone" type="monster" looktype="1007" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Cyndaquil" type="monster" looktype="1058" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Darkrai" type="monster" looktype="3605" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Darmanitan" type="monster" looktype="3851" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dartrix" type="monster" looktype="3424" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Decidueye" type="monster" looktype="3425" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Delcatty" type="monster" looktype="1482" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Delibird" type="monster" looktype="3249" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Delphox" type="monster" looktype="3416" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Deoxys" type="monster" looktype="3636" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dewgong" type="monster" looktype="990" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dewott" type="monster" looktype="3409" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dialga" type="monster" looktype="3091" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Diancie" type="monster" looktype="4024" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Diglett" type="monster" looktype="953" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ditto" type="monster" looktype="1035" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dodrio" type="monster" looktype="988" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Doduo" type="monster" looktype="987" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Donphan" type="monster" looktype="1135" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dragapult" type="monster" looktype="3864" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dragonair" type="monster" looktype="1051" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dragonite" type="monster" looktype="1052" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Drapion" type="monster" looktype="3060" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dratini" type="monster" looktype="1050" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Drifblim" type="monster" looktype="3034" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Drowzee" type="monster" looktype="999" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Druddigon" type="monster" looktype="3905" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dudunsparce" type="monster" looktype="3939" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dugtrio" type="monster" looktype="954" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dunsparce" type="monster" looktype="1109" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dusknoir" type="monster" looktype="3598" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Dustox" type="monster" looktype="3574" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Eelektross" type="monster" looktype="3856" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Eevee" type="monster" looktype="1036" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ekans" type="monster" looktype="926" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Electabuzz" type="monster" looktype="1028" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Electivire" type="monster" looktype="3074" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Electrode" type="monster" looktype="1004" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Emboar" type="monster" looktype="3407" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Empoleon" type="monster" looktype="3003" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Entei" type="monster" looktype="1147" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Escavalier" type="monster" looktype="3942" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Espeon" type="monster" looktype="1099" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Exeggcute" type="monster" looktype="3399" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Exeggutor" type="monster" looktype="1006" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Exploud" type="monster" looktype="1476" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Farigiraf" type="monster" looktype="3938" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Fearow" type="monster" looktype="925" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Fennekin" type="monster" looktype="3414" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Feraligatr" type="monster" looktype="1063" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ferrothorn" type="monster" looktype="3853" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Fire" type="monster" looktype="49" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Flareon" type="monster" looktype="1039" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Floatzel" type="monster" looktype="3027" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Flygon" type="monster" looktype="1511" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Forretress" type="monster" looktype="3190" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Froakie" type="monster" looktype="3420" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Frogadier" type="monster" looktype="3421" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Froslass" type="monster" looktype="3086" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Furret" type="monster" looktype="1065" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Galarian Darmanitan" type="monster" looktype="3879" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Galarian Rapidash" type="monster" looktype="3649" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Galarian Weezing" type="monster" looktype="3650" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gallade" type="monster" looktype="3083" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Galvantula" type="monster" looktype="3855" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Garchomp" type="monster" looktype="3053" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gardevoir" type="monster" looktype="1463" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gastly" type="monster" looktype="3397" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gastrodon" type="monster" looktype="3031" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Genesect" type="monster" looktype="4030" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gengar" type="monster" looktype="997" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Geodude" type="monster" looktype="977" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gholdengo" type="monster" looktype="3947" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Girafarig" type="monster" looktype="3245" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Giratina" type="monster" looktype="3434" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Glaceon" type="monster" looktype="3079" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Glalie" type="monster" looktype="1543" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gliscor" type="monster" looktype="3080" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gloom" type="monster" looktype="947" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gogoat" type="monster" looktype="3865" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Golbat" type="monster" looktype="3395" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Goldeen" type="monster" looktype="3402" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Golduck" type="monster" looktype="3191" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Golem" type="monster" looktype="979" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Golurk" type="monster" looktype="3892" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Goodra" type="monster" looktype="3897" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gorebyss" type="monster" looktype="3585" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gothitelle" type="monster" looktype="3900" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Granbull" type="monster" looktype="1113" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Graveler" type="monster" looktype="978" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Greninja" type="monster" looktype="3422" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Grimer" type="monster" looktype="991" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Grimmsnarl" type="monster" looktype="4061" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Grotle" type="monster" looktype="2996" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Groudon" type="monster" looktype="1564" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Grovyle" type="monster" looktype="1434" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Growlithe" type="monster" looktype="961" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Grumpig" type="monster" looktype="1507" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Gyarados" type="monster" looktype="1033" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hariyama" type="monster" looktype="1478" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hatterene" type="monster" looktype="4065" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Haunter" type="monster" looktype="3398" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hawlucha" type="monster" looktype="3891" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Haxorus" type="monster" looktype="3854" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Heatmor" type="monster" looktype="3877" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Heatran" type="monster" looktype="3093" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Heracross" type="monster" looktype="3192" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hippowdon" type="monster" looktype="3058" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Arcanine" type="monster" looktype="3907" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Avalugg" type="monster" looktype="3923" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Braviary" type="monster" looktype="3920" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Decidueye" type="monster" looktype="3913" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Electrode" type="monster" looktype="3909" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Goodra" type="monster" looktype="3922" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Lilligant" type="monster" looktype="3914" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Samurott" type="monster" looktype="3912" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Typhlosion" type="monster" looktype="3911" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hisuian Zoroark" type="monster" looktype="3651" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hitmonchan" type="monster" looktype="1010" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hitmonlee" type="monster" looktype="1009" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hitmontop" type="monster" looktype="1140" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Honchkrow" type="monster" looktype="3038" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ho-oh" type="monster" looktype="1153" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hoopa" type="monster" looktype="4027" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Horsea" type="monster" looktype="1019" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Houndoom" type="monster" looktype="1132" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Huntail" type="monster" looktype="1548" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hydreigon" type="monster" looktype="3906" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Hypno" type="monster" looktype="1000" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Illumise" type="monster" looktype="3578" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Incineroar" type="monster" looktype="3431" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Infernape" type="monster" looktype="3000" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Iron Bundle" type="monster" looktype="3949" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ivysaur" type="monster" looktype="905" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Jigglypuff" type="monster" looktype="3194" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Jirachi" type="monster" looktype="3589" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Jolteon" type="monster" looktype="1038" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Jumpluff" type="monster" looktype="3558" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Jynx" type="monster" looktype="1027" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kabuto" type="monster" looktype="1043" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kabutops" type="monster" looktype="1044" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kadabra" type="monster" looktype="3196" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kakuna" type="monster" looktype="917" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kangaskhan" type="monster" looktype="1018" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kecleon" type="monster" looktype="1533" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Keldeo" type="monster" looktype="4025" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kingdra" type="monster" looktype="1133" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kingler" type="monster" looktype="1002" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kleavor" type="monster" looktype="3924" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Klinklang" type="monster" looktype="3875" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="koffing turret" type="monster" looktype="164" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Koffing" type="monster" looktype="3400" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Krabby" type="monster" looktype="1001" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kricketune" type="monster" looktype="3010" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Kyogre" type="monster" looktype="1563" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lanturn" type="monster" looktype="3197" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lapras" type="monster" looktype="1034" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Latias" type="monster" looktype="3587" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Latios" type="monster" looktype="3588" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Leafeon" type="monster" looktype="3078" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ledian" type="monster" looktype="3557" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lickilicky" type="monster" looktype="3071" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lickitung" type="monster" looktype="1011" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lilligant" type="monster" looktype="3874" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Linoone" type="monster" looktype="1445" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Litten" type="monster" looktype="3429" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lopunny" type="monster" looktype="3036" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lucario" type="monster" looktype="3056" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ludicolo" type="monster" looktype="1453" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lugia" type="monster" looktype="1152" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lumineon" type="monster" looktype="3065" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lunatone" type="monster" looktype="3582" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lurantis" type="monster" looktype="3829" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Luvdisc" type="monster" looktype="3634" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Luxray" type="monster" looktype="3013" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Lycanroc" type="monster" looktype="3903" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Machamp" type="monster" looktype="971" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Machoke" type="monster" looktype="3198" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Machop" type="monster" looktype="3199" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magcargo" type="monster" looktype="3248" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magearna" type="monster" looktype="3893" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magikarp" type="monster" looktype="1032" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magmar" type="monster" looktype="1029" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magmortar" type="monster" looktype="3075" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magnemite" type="monster" looktype="3200" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magneton" type="monster" looktype="985" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Magnezone" type="monster" looktype="3599" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mamoswine" type="monster" looktype="3081" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Manaphy" type="monster" looktype="3098" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Manectric" type="monster" looktype="1491" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mankey" type="monster" looktype="959" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mantine" type="monster" looktype="3201" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Marowak" type="monster" looktype="1008" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Marshadow" type="monster" looktype="4032" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Marshtomp" type="monster" looktype="1440" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Masquerain" type="monster" looktype="3575" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mawile" type="monster" looktype="1484" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Medicham" type="monster" looktype="1489" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Abomasnow" type="monster" looktype="3494" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Absol" type="monster" looktype="3495" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Aerodactyl" type="monster" looktype="3496" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Aggron" type="monster" looktype="3498" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Alakazam" type="monster" looktype="3499" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Altaria" type="monster" looktype="3500" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Ampharos" type="monster" looktype="3502" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Audino" type="monster" looktype="3547" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Banette" type="monster" looktype="3503" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Beedrill" type="monster" looktype="3504" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Blastoise" type="monster" looktype="3505" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Blaziken" type="monster" looktype="3507" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Camerupt" type="monster" looktype="3508" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Charizard X" type="monster" looktype="3509" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Charizard Y" type="monster" looktype="3511" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Gallade" type="monster" looktype="3513" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Garchomp" type="monster" looktype="3514" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Gardevoir" type="monster" looktype="3515" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Gengar" type="monster" looktype="3516" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Glalie" type="monster" looktype="3518" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Gyarados" type="monster" looktype="3520" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Heracross" type="monster" looktype="3521" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Houndoom" type="monster" looktype="3522" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Kangaskhan" type="monster" looktype="3523" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Lopunny" type="monster" looktype="3524" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Lucario" type="monster" looktype="3525" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Manectric" type="monster" looktype="3526" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Mawile" type="monster" looktype="3528" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Medicham" type="monster" looktype="3529" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Metagross" type="monster" looktype="3530" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Pidgeot" type="monster" looktype="3532" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Pinsir" type="monster" looktype="3534" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Sableye" type="monster" looktype="3536" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Salamence" type="monster" looktype="3537" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Sceptile" type="monster" looktype="3539" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Scizor" type="monster" looktype="3540" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Sharpedo" type="monster" looktype="3948" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Slowbro" type="monster" looktype="3541" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Steelix" type="monster" looktype="3542" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Swampert" type="monster" looktype="3544" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Tyranitar" type="monster" looktype="3545" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mega Venusaur" type="monster" looktype="3546" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Meganium" type="monster" looktype="1057" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Melmetal" type="monster" looktype="4023" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Meloetta" type="monster" looktype="3448" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Meowth" type="monster" looktype="3203" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mesprit" type="monster" looktype="3089" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Metagross" type="monster" looktype="1557" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Metapod" type="monster" looktype="914" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mew" type="monster" looktype="1054" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mewtwo" type="monster" looktype="1053" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mightyena" type="monster" looktype="1443" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Milotic" type="monster" looktype="1531" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Miltank" type="monster" looktype="1144" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mimikyu" type="monster" looktype="3838" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Minun" type="monster" looktype="1493" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mismagius" type="monster" looktype="3635" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Missingno" type="monster" looktype="3432" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Moltres" type="monster" looktype="3555" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Monferno" type="monster" looktype="2999" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mothim" type="monster" looktype="3022" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mr. Mime" type="monster" looktype="1025" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mr. Rime" type="monster" looktype="3652" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Mudkip" type="monster" looktype="1439" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Muk" type="monster" looktype="992" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidoking" type="monster" looktype="937" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidoqueen" type="monster" looktype="934" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidoran Female" type="monster" looktype="932" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidoran Male" type="monster" looktype="935" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidorina" type="monster" looktype="933" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Nidorino" type="monster" looktype="936" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ninetales" type="monster" looktype="941" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ninjask" type="monster" looktype="3577" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Noctowl" type="monster" looktype="1067" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Noivern" type="monster" looktype="3943" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Octillery" type="monster" looktype="1127" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Oddish" type="monster" looktype="946" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Omanyte" type="monster" looktype="1041" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Omastar" type="monster" looktype="1042" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Onix" type="monster" looktype="998" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Oranguru" type="monster" looktype="3861" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Oshawott" type="monster" looktype="3408" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Overqwil" type="monster" looktype="3915" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pachirisu" type="monster" looktype="3025" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Palkia" type="monster" looktype="3092" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pangoro" type="monster" looktype="3858" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Paras" type="monster" looktype="949" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Parasect" type="monster" looktype="950" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Passimian" type="monster" looktype="3859" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pelipper" type="monster" looktype="3592" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Persian" type="monster" looktype="956" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Phione" type="monster" looktype="3097" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pidgeot" type="monster" looktype="921" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pidgeotto" type="monster" looktype="3206" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pidgey" type="monster" looktype="919" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pignite" type="monster" looktype="3406" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="pikachu turret" type="monster" looktype="168" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pikachu" type="monster" looktype="928" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Pinsir" type="monster" looktype="1030" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Piplup" type="monster" looktype="3001" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Plusle" type="monster" looktype="1492" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Politoed" type="monster" looktype="3209" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Poliwag" type="monster" looktype="963" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Poliwhirl" type="monster" looktype="964" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Poliwrath" type="monster" looktype="965" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ponyta" type="monster" looktype="980" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Popplio" type="monster" looktype="3426" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="porygon turret" type="monster" looktype="161" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Porygon" type="monster" looktype="1040" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Porygon2" type="monster" looktype="3560" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Porygon-Z" type="monster" looktype="3082" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Primarina" type="monster" looktype="3428" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Primeape" type="monster" looktype="960" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Prinplup" type="monster" looktype="3002" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Probopass" type="monster" looktype="3603" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Psyduck" type="monster" looktype="3211" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Purugly" type="monster" looktype="3040" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Quagsire" type="monster" looktype="1098" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Quilava" type="monster" looktype="1059" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Quilladin" type="monster" looktype="3418" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Qwilfish" type="monster" looktype="3559" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Raichu" type="monster" looktype="929" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Raikou" type="monster" looktype="1146" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rampardos" type="monster" looktype="3017" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rapidash" type="monster" looktype="981" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Raticate" type="monster" looktype="3213" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rattata" type="monster" looktype="3214" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rayquaza" type="monster" looktype="1565" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Regice" type="monster" looktype="3586" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Regigigas" type="monster" looktype="3094" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Regirock" type="monster" looktype="1558" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Registeel" type="monster" looktype="1560" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Relicanth" type="monster" looktype="1550" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rhydon" type="monster" looktype="1015" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rhyhorn" type="monster" looktype="1014" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rhyperior" type="monster" looktype="3072" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Roserade" type="monster" looktype="3015" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rotom" type="monster" looktype="3454" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Rowlet" type="monster" looktype="3423" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sableye" type="monster" looktype="1483" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Salamence" type="monster" looktype="1554" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Salazzle" type="monster" looktype="3830" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Samurott" type="monster" looktype="3410" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sandshrew" type="monster" looktype="3215" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sandslash" type="monster" looktype="3216" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sceptile" type="monster" looktype="1435" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Scizor" type="monster" looktype="1115" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Scolipede" type="monster" looktype="3867" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Scyther" type="monster" looktype="1026" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Seadra" type="monster" looktype="1020" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Seaking" type="monster" looktype="3404" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Seel" type="monster" looktype="989" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Serperior" type="monster" looktype="3413" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Servine" type="monster" looktype="3412" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Seviper" type="monster" looktype="1517" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sharpedo" type="monster" looktype="1500" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Shaymin" type="monster" looktype="3493" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Shedinja" type="monster" looktype="3576" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Shellder" type="monster" looktype="993" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Shiftry" type="monster" looktype="1456" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Shuckle" type="monster" looktype="1116" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Skarmory" type="monster" looktype="1130" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Skuntank" type="monster" looktype="3043" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Slaking" type="monster" looktype="1470" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Slowbro" type="monster" looktype="983" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Slowking" type="monster" looktype="1102" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Slowpoke" type="monster" looktype="982" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Smeargle" type="monster" looktype="1138" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sneasler" type="monster" looktype="3917" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Snivy" type="monster" looktype="3411" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Snorlax" type="monster" looktype="1046" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Solrock" type="monster" looktype="3583" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Spearow" type="monster" looktype="924" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Spinda" type="monster" looktype="1508" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Spiritomb" type="monster" looktype="3601" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="squirtle turret" type="monster" looktype="165" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Squirtle" type="monster" looktype="910" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Stantler" type="monster" looktype="3235" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Staraptor" type="monster" looktype="3006" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Starmie" type="monster" looktype="1024" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Staryu" type="monster" looktype="1023" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Steelix" type="monster" looktype="1111" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sudowoodo" type="monster" looktype="1088" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Suicune" type="monster" looktype="1148" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sunflora" type="monster" looktype="1095" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Swalot" type="monster" looktype="1498" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Swampert" type="monster" looktype="1441" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Swellow" type="monster" looktype="1458" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sylveon" type="monster" looktype="3878" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Talonflame" type="monster" looktype="3895" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tangela" type="monster" looktype="1017" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tangrowth" type="monster" looktype="3073" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tauros" type="monster" looktype="1031" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tentacool" type="monster" looktype="3396" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tentacruel" type="monster" looktype="976" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tepig" type="monster" looktype="3405" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Toedscruel" type="monster" looktype="3935" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Togekiss" type="monster" looktype="3076" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Torchic" type="monster" looktype="1436" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Torkoal" type="monster" looktype="1505" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Torracat" type="monster" looktype="3430" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Torterra" type="monster" looktype="2997" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Totodile" type="monster" looktype="1061" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Toxicroak" type="monster" looktype="3062" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Treecko" type="monster" looktype="1433" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Trevenant" type="monster" looktype="3860" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tropius" type="monster" looktype="1538" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tsareena" type="monster" looktype="3857" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Turtonator" type="monster" looktype="3863" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Typhlosion" type="monster" looktype="1060" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Tyranitar" type="monster" looktype="1151" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Umbreon" type="monster" looktype="1100" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Unown" type="monster" looktype="1104" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ursaluna" type="monster" looktype="3926" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Ursaring" type="monster" looktype="3239" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Uxie" type="monster" looktype="3088" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Vaporeon" type="monster" looktype="1037" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Venomoth" type="monster" looktype="3240" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Venonat" type="monster" looktype="951" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Venusaur" type="monster" looktype="906" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Vespiquen" type="monster" looktype="3602" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Victini" type="monster" looktype="4031" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Victreebel" type="monster" looktype="974" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Vikavolt" type="monster" looktype="3831" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Vileplume" type="monster" looktype="948" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Volbeat" type="monster" looktype="3579" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Volcanion" type="monster" looktype="4029" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Volcarona" type="monster" looktype="3869" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Voltorb" type="monster" looktype="1003" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Vulpix" type="monster" looktype="940" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wailord" type="monster" looktype="3580" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Walrein" type="monster" looktype="1546" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wartortle" type="monster" looktype="911" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Water Crystal" type="monster" looktype="286" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Weavile" type="monster" looktype="3069" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Weedle" type="monster" looktype="916" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Weepinbell" type="monster" looktype="973" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Weezing" type="monster" looktype="3401" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Whiscash" type="monster" looktype="3584" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wigglytuff" type="monster" looktype="943" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wobbuffet" type="monster" looktype="1105" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wormadam" type="monster" looktype="3021" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wugtrio" type="monster" looktype="3936" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Wyrdeer" type="monster" looktype="3925" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Xatu" type="monster" looktype="3243" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Yanmega" type="monster" looktype="3077" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zangoose" type="monster" looktype="1516" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zapdos" type="monster" looktype="3553" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zarude" type="monster" looktype="3871" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zeraora" type="monster" looktype="4022" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zoroark" type="monster" looktype="3647" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Zubat" type="monster" looktype="3394" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Castform" type="monster" looktype="3435" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Farfetch'd" type="monster" looktype="986" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Sirfetch'd" type="monster" looktype="3648" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" />
+		<creature name="Turtwig" type="monster" looktype="2995" lookitem="0" lookaddon="0" lookhead="0" lookbody="0" looklegs="0" lookfeet="0" /></monsters>
